@@ -8,6 +8,7 @@ Skills I use with Claude, plus a quick guide so you can copy my setup.
 |---|---|---|
 | [`deckless-study-kit`](skills/deckless-study-kit/SKILL.md) | Turns lecture slides + past papers into a complete **Learn Notes** page and a separate **Active Recall** page, so you can study without opening the slides. | Desmond |
 | [`dribbble-ui-skills`](skills/dribbble-ui-skills/SKILL.md) | Dribbble-style UI constraints (light mode, Inter, 4px grid) for building interfaces. | design-skills (MIT), via MCP Market |
+| [`goodhart-check`](skills/goodhart-check/SKILL.md) | Whenever you set a target or KPI, runs a 4-point Goodhart's Law / Cobra Effect check (gaming risk, counter-metric, real outcome, exit plan). | Desmond |
 
 ## Set up Claude like mine
 
